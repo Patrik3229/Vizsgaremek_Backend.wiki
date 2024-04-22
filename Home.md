@@ -3,7 +3,7 @@
 ***
 
 * API, Frontend, Vitest project `npm i` kiadása.
-* A vizsgaremek_extras repóban van a adatbázisank a dump fájlja.
+* A vizsgaremek_extras repóban van az adatbázisank a dump fájlja.
 * Indítás előtt az env.example fájlból csináljon egy másolatot és nevezze el "env"-nek. Az ADMIN_PASS változó értékét írja át arra a jelszóra, amit használni szeretne a menedzser fiók jelszavaként.
 > A jelszónak minimum 1 nagybetűt és 1 számot kell tartalmaznia, illetve minimum 8 karakter hosszú kell lennie.
 * A `TOKEN_SECRET="<insert-jwt-signing-token-secret-here>"` helyére helyezzen el random stringet.
