@@ -1,0 +1,1 @@
+## Készítette: Elekes Fanni, Kovács Patrik
