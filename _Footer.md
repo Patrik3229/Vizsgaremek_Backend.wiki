@@ -1,1 +1,1 @@
-## Készítette: Elekes Fanni, Kovács Patrik
+## Készítette: Elekes Fanni, Kovács Patrik 14.S
